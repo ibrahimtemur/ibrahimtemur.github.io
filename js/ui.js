@@ -2,7 +2,7 @@
    PORTFOLIO UI ENGINE (js/ui.js)
    Coordinates Navigation Rail, Curtain Menu, Right Slide-Out Case-Study Drawer,
    Custom Cursor, Preloader, Skills Interactions, IoT State Machine,
-   Featured Mac Remote Stepper, Projects Track & List Views, and Email Copy.
+   Featured Desktop Remote Stepper, Projects Track & List Views, and Email Copy.
    ========================================================================== */
 
 import {
@@ -13,17 +13,17 @@ import {
   t,
   initI18n,
   onLanguageChange
-} from "./i18n.js?v=15";
-import { getActiveTheme, getThemeSceneColors, initTheme } from "./theme.js?v=15";
+} from "./i18n.js?v=16";
+import { getActiveTheme, getThemeSceneColors, initTheme } from "./theme.js?v=16";
 import {
   EMAIL_ADDRESS,
   SOCIAL_LINKS,
   PROJECTS_DATA,
   getProjects,
   getProjectById
-} from "./projects-data.js?v=15";
-import { syncWithGitHubApi, updateGitHubStatusLabel } from "./github.js?v=15";
-import { initPalette } from "./palette.js?v=15";
+} from "./projects-data.js?v=16";
+import { syncWithGitHubApi, updateGitHubStatusLabel } from "./github.js?v=16";
+import { initPalette } from "./palette.js?v=16";
 
 export { getActiveLang, getThemeSceneColors };
 
@@ -374,7 +374,7 @@ function initSkillsInteractions() {
 }
 
 /* --------------------------------------------------------------------------
-   7. SCENE 04 — FEATURED MAC REMOTE STEPPER & PREVIEW TOGGLE
+   7. SCENE 04 — FEATURED DESKTOP REMOTE STEPPER & PREVIEW TOGGLE
    -------------------------------------------------------------------------- */
 export function updateFeaturedScreen(idx) {
   const lang = getActiveLang();
@@ -779,7 +779,7 @@ function buildDetailDrawerMarkup(key) {
         <p class="drawer-subtitle">${t("about.subtitle")}</p>
 
         <div class="drawer-stats-row">
-          <div class="drawer-stat-item"><span>3+</span><span class="muted">${t("hero.metric.stores")}</span></div>
+          <div class="drawer-stat-item"><span>4</span><span class="muted">${t("hero.metric.stores")}</span></div>
           <div class="drawer-stat-item"><span>4</span><span class="muted">${t("hero.metric.domains")}</span></div>
           <div class="drawer-stat-item"><span>GDG</span><span class="muted">${t("hero.metric.community")}</span></div>
         </div>
@@ -822,7 +822,7 @@ function buildDetailDrawerMarkup(key) {
       {
         title: t("skills.cat3.title"),
         desc: t("skills.cat3.desc"),
-        items: ["Docker", "Microsoft SQL Server", "MySQL", "PostgreSQL (Neon Serverless)", "WebSockets (Asyncio)", "Zeroconf / Bonjour (mDNS)", "Git & GitHub Actions", "Vercel & Oracle Cloud VPS"]
+        items: ["Docker", "Microsoft SQL Server", "MySQL", "PostgreSQL (Neon Serverless)", "WebSockets (TLS / Asyncio)", "Zeroconf / Bonjour (mDNS)", "Git & GitHub Actions", "Vercel & Caddy TLS VPS"]
       },
       {
         title: t("skills.cat4.title"),
@@ -858,12 +858,12 @@ function buildDetailDrawerMarkup(key) {
     return {
       kicker: t("featured.eyebrow"),
       html: `
-        <h2 class="drawer-title">Mac Remote & Desktop Remote</h2>
+        <h2 class="drawer-title">Desktop Remote</h2>
         <p class="drawer-subtitle">${t("featured.card.tagline")}</p>
 
         <div class="drawer-stats-row">
-          <div class="drawer-stat-item"><span>v1.5.0</span><span class="muted">macOS | iOS | Android</span></div>
-          <div class="drawer-stat-item"><span>800p–2200p</span></div>
+          <div class="drawer-stat-item"><span>v2.0.0</span><span class="muted">Windows | macOS | iOS &amp; iPadOS | Android</span></div>
+          <div class="drawer-stat-item"><span>800p–2200p</span><span class="muted">TLS wss:// · 16:9</span></div>
           <div class="drawer-stat-item"><span class="muted">${t("featured.badge.notarized")}</span></div>
         </div>
 
@@ -880,7 +880,7 @@ function buildDetailDrawerMarkup(key) {
         ${
           screen
             ? `<section class="drawer-section-block">
-                 <img src="${screen.src}" alt="Mac Remote Screenshot" class="drawer-gallery-img" loading="lazy" />
+                 <img src="${screen.src}" alt="Desktop Remote Screenshot" class="drawer-gallery-img" loading="lazy" />
                  <p class="drawer-prose">${screen.caption}</p>
                </section>`
             : ""
@@ -893,6 +893,9 @@ function buildDetailDrawerMarkup(key) {
             </a>
             <a href="https://apps.apple.com/tr/app/desktop-remote/id6812348430?l=tr" target="_blank" rel="noopener noreferrer" class="drawer-link-btn is-primary">
               <span>${t("featured.btn.ios.main")}</span>
+            </a>
+            <a href="https://apps.microsoft.com/detail/9MWQBN375TSJ" target="_blank" rel="noopener noreferrer" class="drawer-link-btn is-primary">
+              <span>${t("featured.btn.ms.main")}</span>
             </a>
             <a href="https://github.com/ibrahimtemur/mac-remote-app/releases/latest" target="_blank" rel="noopener noreferrer" class="drawer-link-btn">
               <span>${t("featured.btn.dmg.main")}</span>

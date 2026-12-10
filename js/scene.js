@@ -2,7 +2,7 @@
    3D WEBGL SCENE ENGINE (js/scene.js)
    Single transparent WebGLRenderer (alpha: true, DPR <= 2, visibility-paused),
    theme-reactive petrol/limestone + turquoise + amber lighting/fog/shaders,
-   Scene 01 Hero 3D Portrait Monolith, Scene 04 Mac Remote Precision Stage,
+   Scene 01 Hero 3D Portrait Monolith, Scene 04 Desktop Remote Precision Stage,
    and 7-station spatial anchors for Phase 2 installations.
    ========================================================================== */
 
@@ -12,9 +12,9 @@ import {
   HERO_INTRO_START_Z,
   HERO_INTRO_END_Z,
   createCameraRig
-} from "./camera-path.js?v=15";
-import { FEATURED_SCREENS, getActiveLang } from "./i18n.js?v=15";
-import { getActiveTheme, getThemeSceneColors } from "./theme.js?v=15";
+} from "./camera-path.js?v=16";
+import { FEATURED_SCREENS, getActiveLang } from "./i18n.js?v=16";
+import { getActiveTheme, getThemeSceneColors } from "./theme.js?v=16";
 
 const MAC_SCREENSHOT_BASE =
   "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/";
@@ -115,7 +115,7 @@ function composeMacDesktopTexture(sourceImgOrCanvas, lang = "tr", maxAnisotropy 
   ctx.fillStyle = "#F2F5F4";
   ctx.font = "700 18px Inter, -apple-system, sans-serif";
   ctx.textBaseline = "middle";
-  ctx.fillText("Mac Remote", 62, 21);
+  ctx.fillText("Desktop Remote", 62, 21);
 
   ctx.fillStyle = "#B8C7C9";
   ctx.font = "500 16px Inter, -apple-system, sans-serif";
@@ -124,7 +124,7 @@ function composeMacDesktopTexture(sourceImgOrCanvas, lang = "tr", maxAnisotropy 
       ? ["File", "Edit", "View", "Window", "Help"]
       : ["Dosya", "Düzen", "Görünüm", "Pencere", "Yardım"];
   menus.forEach((label, idx) => {
-    ctx.fillText(label, 215 + idx * 92, 21);
+    ctx.fillText(label, 248 + idx * 92, 21);
   });
 
   // Subtle frosted desktop widgets behind centered mac_server window
@@ -150,11 +150,20 @@ function composeMacDesktopTexture(sourceImgOrCanvas, lang = "tr", maxAnisotropy 
   ctx.stroke();
   ctx.restore();
 
-  // Prominent center foreground window: real mac_server_tr/en.png at exact 740:1304 ratio
-  const winH = 1004;
-  const winW = Math.round(winH * (740 / 1304));
+  // Prominent center foreground window: fits landscape & portrait server captures cleanly
+  const srcW = sourceImgOrCanvas?.naturalWidth || sourceImgOrCanvas?.width || 1620;
+  const srcH = sourceImgOrCanvas?.naturalHeight || sourceImgOrCanvas?.height || 980;
+  const srcRatio = srcW / Math.max(1, srcH);
+  const maxW = 1620;
+  const maxH = 980;
+  let winW = maxW;
+  let winH = Math.round(winW / srcRatio);
+  if (winH > maxH) {
+    winH = maxH;
+    winW = Math.round(winH * srcRatio);
+  }
   const winX = Math.round((w - winW) * 0.5);
-  const winY = 82;
+  const winY = Math.round(40 + (1084 - winH) * 0.5);
 
   ctx.save();
   ctx.shadowColor = "rgba(0, 0, 0, 0.6)";
@@ -206,75 +215,79 @@ function createDevicePlaceholderTexture(kind, lang = "tr") {
   const canvas = document.createElement("canvas");
 
   if (kind === "server") {
-    canvas.width = 740;
-    canvas.height = 1304;
+    canvas.width = 1280;
+    canvas.height = 776;
     const ctx = canvas.getContext("2d");
 
-    const bg = ctx.createLinearGradient(0, 0, 0, 1304);
+    const bg = ctx.createLinearGradient(0, 0, 0, 776);
     bg.addColorStop(0, "#102026");
     bg.addColorStop(1, "#0E1B20");
     ctx.fillStyle = bg;
-    ctx.fillRect(0, 0, 740, 1304);
+    ctx.fillRect(0, 0, 1280, 776);
 
     // Header bar
     ctx.fillStyle = "#162D33";
-    ctx.fillRect(0, 0, 740, 96);
+    ctx.fillRect(0, 0, 1280, 84);
 
     ctx.fillStyle = "#3CCFC0";
     ctx.beginPath();
-    ctx.arc(54, 48, 8, 0, Math.PI * 2);
+    ctx.arc(48, 42, 8, 0, Math.PI * 2);
     ctx.fill();
 
     ctx.fillStyle = "#F2F5F4";
-    ctx.font = "700 28px Inter, -apple-system, sans-serif";
-    ctx.fillText("Mac Remote Server", 86, 57);
+    ctx.font = "700 26px Inter, -apple-system, sans-serif";
+    ctx.fillText("Desktop Remote Server", 78, 51);
 
-    // QR Pairing Frame Silhouette
-    ctx.strokeStyle = "rgba(60, 207, 192, 0.4)";
-    ctx.lineWidth = 3;
-    drawRoundedRectPath(ctx, 140, 210, 460, 460, 28);
-    ctx.stroke();
-
-    ctx.fillStyle = "#162D33";
-    drawRoundedRectPath(ctx, 175, 245, 390, 390, 20);
-    ctx.fill();
-
-    // Stylized geometric matrix pattern
-    ctx.fillStyle = "rgba(242, 245, 244, 0.22)";
-    for (let r = 0; r < 7; r++) {
-      for (let c = 0; c < 7; c++) {
-        if ((r + c) % 2 === 0 || (r < 2 && c < 2) || (r > 4 && c < 2) || (r < 2 && c > 4)) {
-          ctx.fillRect(225 + c * 44, 295 + r * 44, 28, 28);
-        }
-      }
-    }
-
-    // PIN slots
+    // Left column: TLS status, 6-digit PIN & controls
     ctx.fillStyle = "#B8C7C9";
-    ctx.font = "600 22px Inter, -apple-system, sans-serif";
-    ctx.textAlign = "center";
-    ctx.fillText(lang === "en" ? "LAN · WAN Pairing" : "LAN · WAN Eşleştirme", 370, 760);
+    ctx.font = "600 20px Inter, -apple-system, sans-serif";
+    ctx.fillText("TLS wss:// · LAN · Pro WAN", 64, 150);
 
-    for (let i = 0; i < 4; i++) {
+    for (let i = 0; i < 6; i++) {
       ctx.fillStyle = "#162D33";
-      ctx.strokeStyle = "rgba(242, 166, 90, 0.45)";
+      ctx.strokeStyle = "rgba(242, 166, 90, 0.48)";
       ctx.lineWidth = 2;
-      drawRoundedRectPath(ctx, 156 + i * 114, 815, 86, 102, 16);
+      drawRoundedRectPath(ctx, 64 + i * 94, 196, 78, 96, 14);
       ctx.fill();
       ctx.stroke();
 
       ctx.fillStyle = "#F2A65A";
       ctx.beginPath();
-      ctx.arc(199 + i * 114, 866, 7, 0, Math.PI * 2);
+      ctx.arc(103 + i * 94, 244, 7, 0, Math.PI * 2);
       ctx.fill();
     }
 
-    // Status lines
     ctx.fillStyle = "rgba(242, 245, 244, 0.1)";
-    drawRoundedRectPath(ctx, 96, 995, 548, 72, 16);
+    drawRoundedRectPath(ctx, 64, 344, 548, 68, 14);
     ctx.fill();
-    drawRoundedRectPath(ctx, 96, 1095, 548, 72, 16);
+    drawRoundedRectPath(ctx, 64, 434, 548, 68, 14);
     ctx.fill();
+    drawRoundedRectPath(ctx, 64, 524, 548, 68, 14);
+    ctx.fill();
+
+    // Right column: QR Pairing Frame Silhouette
+    ctx.strokeStyle = "rgba(60, 207, 192, 0.4)";
+    ctx.lineWidth = 3;
+    drawRoundedRectPath(ctx, 736, 152, 444, 444, 26);
+    ctx.stroke();
+
+    ctx.fillStyle = "#162D33";
+    drawRoundedRectPath(ctx, 768, 184, 380, 380, 18);
+    ctx.fill();
+
+    ctx.fillStyle = "rgba(242, 245, 244, 0.22)";
+    for (let r = 0; r < 7; r++) {
+      for (let c = 0; c < 7; c++) {
+        if ((r + c) % 2 === 0 || (r < 2 && c < 2) || (r > 4 && c < 2) || (r < 2 && c > 4)) {
+          ctx.fillRect(808 + c * 44, 224 + r * 44, 28, 28);
+        }
+      }
+    }
+
+    ctx.fillStyle = "#B8C7C9";
+    ctx.font = "600 18px Inter, -apple-system, sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText(lang === "en" ? "LAN · Pro WAN Pairing" : "LAN · Pro WAN Eşleştirme", 958, 642);
 
     return composeMacDesktopTexture(canvas, lang);
   }
@@ -294,18 +307,16 @@ function createDevicePlaceholderTexture(kind, lang = "tr") {
   // Top bar
   ctx.fillStyle = "#F2F5F4";
   ctx.font = "700 32px Inter, -apple-system, sans-serif";
-  ctx.fillText("Mac Remote", 54, 140);
+  ctx.fillText("Desktop Remote", 54, 140);
 
   ctx.fillStyle = "#3CCFC0";
   ctx.font = "600 20px Inter, -apple-system, sans-serif";
   ctx.fillText(
     kind === "mobile-trackpad"
       ? lang === "en"
-        ? "Trackpad & Live Mirror"
-        : "Trackpad & Canlı Ekran"
-      : lang === "en"
-      ? "Zeroconf / Bonjour"
-      : "Zeroconf / Bonjour Keşfi",
+        ? "Trackpad & 16:9 Preview"
+        : "Trackpad & 16:9 Önizleme"
+      : "TLS wss:// · LAN & WAN",
     54,
     182
   );
@@ -723,7 +734,7 @@ function createHeroMonolith(initialPalette) {
 }
 
 /* --------------------------------------------------------------------------
-   5. SCENE 04 — MAC REMOTE PRECISION HARDWARE SLABS & FLOWING LIGHT BRIDGE
+   5. SCENE 04 — DESKTOP REMOTE PRECISION HARDWARE SLABS & FLOWING LIGHT BRIDGE
    -------------------------------------------------------------------------- */
 function createPrecisionDeviceSlab({
   screenWidth,
@@ -1386,8 +1397,11 @@ function createMacRemoteStage(initialPalette, maxAnisotropy) {
         ? placeholders.mobileDiscovery[langKey]
         : placeholders.mobileTrackpad[langKey];
 
-    const mobileUrl = screens[mobileIdx]?.src || `${MAC_SCREENSHOT_BASE}${langKey}${mobileIdx + 1}.png`;
-    const serverUrl = screens[2]?.src || `${MAC_SCREENSHOT_BASE}mac_server_${langKey}.png`;
+    const mobileUrl =
+      screens[mobileIdx]?.src ||
+      `${MAC_SCREENSHOT_BASE}${langKey}_${mobileIdx === 0 ? "connect" : "trackpad"}.png`;
+    const serverUrl =
+      screens[2]?.src || `${MAC_SCREENSHOT_BASE}desktop_server_${langKey}.png`;
 
     loadCachedTexture(mobileUrl, mobileFallback, (tex) => {
       mobileSlab.setTexture(tex, instant);
@@ -1810,7 +1824,7 @@ function createCorridorAtmosphere(initialPalette) {
 }
 
 /* --------------------------------------------------------------------------
-   7. MASTER SCENE CONTROLLER EXPORT (HERO + MAC REMOTE + ATMOSPHERE)
+   7. MASTER SCENE CONTROLLER EXPORT (HERO + DESKTOP REMOTE + ATMOSPHERE)
    -------------------------------------------------------------------------- */
 function createFallbackController() {
   applyWebglFallbackClass();
@@ -1960,7 +1974,7 @@ export function initPortfolioScene(options = {}) {
   scene.add(heroMonolith.group);
   stationGroups.set("scene-hero", heroMonolith.group);
 
-  // Station 04 — Mac Remote Pinned 3D Stage (Portfolio only)
+  // Station 04 — Desktop Remote Pinned 3D Stage (Portfolio only)
   const macRemoteStage = isLegalMode
     ? null
     : createMacRemoteStage(initialPalette, maxAnisotropy);

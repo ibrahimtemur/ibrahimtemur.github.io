@@ -1,12 +1,12 @@
 /* ==========================================================================
    PORTFOLIO ORCHESTRATOR (js/main.js)
    Wires UI Engine, Preloader, Three.js 3D World, Lenis Smooth Scroll,
-   GSAP ScrollTrigger Section Spline Mapping & Scene 04 Mac Remote Pinning.
+   GSAP ScrollTrigger Section Spline Mapping & Scene 04 Desktop Remote Pinning.
    ========================================================================== */
 
-import { CAMERA_STATIONS } from "./camera-path.js?v=15";
-import { initPortfolioScene } from "./scene.js?v=15";
-import { getActiveTheme } from "./theme.js?v=15";
+import { CAMERA_STATIONS } from "./camera-path.js?v=16";
+import { initPortfolioScene } from "./scene.js?v=16";
+import { getActiveTheme } from "./theme.js?v=16";
 import {
   initUI,
   dismissPreloader,
@@ -14,7 +14,7 @@ import {
   setScrollProgress,
   updateFeaturedScreen,
   getActiveLang
-} from "./ui.js?v=15";
+} from "./ui.js?v=16";
 
 function getDocumentOffsetTop(el) {
   if (!el) return 0;
@@ -181,7 +181,7 @@ function bootPortfolio() {
     }, 680);
   }
 
-  // 5. Scene 04 (Mac Remote) GSAP ScrollTrigger Pinning (Desktop >= 961px, no reduced-motion)
+  // 5. Scene 04 (Desktop Remote) GSAP ScrollTrigger Pinning (Desktop >= 821px, no reduced-motion)
   const featuredSection =
     document.getElementById("scene-featured") || document.getElementById("featured");
 

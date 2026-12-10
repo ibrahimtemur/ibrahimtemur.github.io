@@ -1,6 +1,6 @@
 /* ==========================================================================
    BILINGUAL DICTIONARY & I18N ENGINE (TR / EN)
-   Preserves 100% of original copy, typewriter phrases, and Mac Remote screens.
+   Preserves 100% of original copy, typewriter phrases, and Desktop Remote screens.
    ========================================================================== */
 
 export const I18N = {
@@ -14,15 +14,15 @@ export const I18N = {
     "nav.contact": "İletişim",
 
     "hero.badge.gdg": "GDG on Campus — Yazılım Core Team Üyesi",
-    "hero.badge.store": "Google Play & App Store'da Yayında Ürün Sahibi",
+    "hero.badge.store": "App Store, Google Play & Microsoft Store'da Yayında Ürün Sahibi",
     "hero.greeting": "Merhaba, ben",
     "hero.role": "Bilgisayar Mühendisliği Öğrencisi &amp;<br />Yazılım Geliştirici",
     "hero.profile.sub": "Bilgisayar Mühendisliği · GDG Core Team",
-    "hero.desc": "<strong>Bilgisayar Mühendisliği</strong> öğrencisi ve <strong>GDG on Campus Yazılım Core Team</strong> üyesiyim. Donanım seviyesinde sistem programlama ve gerçek zamanlı ekran aktarımından (<strong>macOS, iOS, Android, Flutter</strong>), ölçeklenebilir Full-Stack web mimarilerine (<strong>React 19, ASP.NET Core MVC, PostgreSQL</strong>) ve <strong>ESP32/ESP8266 IoT</strong> çözümlerine kadar uçtan uca ürünler geliştiriyorum.",
+    "hero.desc": "<strong>Bilgisayar Mühendisliği</strong> öğrencisi ve <strong>GDG on Campus Yazılım Core Team</strong> üyesiyim. Donanım seviyesinde sistem programlama ve gerçek zamanlı ekran aktarımından (<strong>Windows, macOS, iOS, Android, Flutter</strong>), ölçeklenebilir Full-Stack web mimarilerine (<strong>React 19, ASP.NET Core MVC, PostgreSQL</strong>) ve <strong>ESP32/ESP8266 IoT</strong> çözümlerine kadar uçtan uca ürünler geliştiriyorum.",
     "hero.cta.projects": "Projelerimi İncele",
     "hero.cta.contact": "İletişime Geç",
     "hero.cta.details": "Detayları Oku",
-    "hero.metric.stores": "Mağazada Yayında (iOS, Android, macOS)",
+    "hero.metric.stores": "Platformda Yayında (Windows, macOS, iOS, Android)",
     "hero.metric.domains": "Mühendislik Disiplini (Mobil, Web, Sistem, IoT)",
     "hero.metric.community": "GDG on Campus Core Team",
 
@@ -31,13 +31,13 @@ export const I18N = {
     "about.subtitle": "Düşük gecikmeli yerel sistemlerden bulut tabanlı Full-Stack web uygulamalarına ve gömülü mikrodenetleyici projelerine uzanan çok disiplinli yazılım mühendisliği yaklaşımı.",
 
     "about.card1.title": "Bilgisayar Mühendisliği & Uçtan Uca Ürün Geliştirme",
-    "about.card1.text": "<strong>Bilgisayar Mühendisliği</strong> eğitimim boyunca teorik algoritma ve veri yapısı temellerini doğrudan gerçek dünya ürünlerine dönüştürmeye odaklandım. Bir fikri yalnızca prototip aşamasında bırakmayıp; <strong>Apple App Store</strong>, <strong>Google Play Store</strong>, <strong>Apple Notary onaylı macOS DMG</strong> paketleri ve <strong>Vercel Serverless</strong> ortamlarında son kullanıcıya ulaşan canlı sistemler olarak yayınlıyorum.",
+    "about.card1.text": "<strong>Bilgisayar Mühendisliği</strong> eğitimim boyunca teorik algoritma ve veri yapısı temellerini doğrudan gerçek dünya ürünlerine dönüştürmeye odaklandım. Bir fikri yalnızca prototip aşamasında bırakmayıp; <strong>Apple App Store</strong>, <strong>Google Play Store</strong>, <strong>Microsoft Store</strong>, <strong>Apple Notary onaylı macOS DMG</strong> &amp; <strong>Windows kurulum</strong> paketleri ve <strong>Vercel Serverless</strong> ortamlarında son kullanıcıya ulaşan canlı sistemler olarak yayınlıyorum.",
 
     "about.card2.title": "GDG on Campus — Yazılım Core Team",
     "about.card2.text": "<strong>Google Developer Groups (GDG) on Campus</strong> bünyesinde <strong>Yazılım (Software) Core Team Üyesi</strong> olarak aktif görev alıyorum. Topluluk etkinliklerinde yüzlerce katılımcının ortak ilgi alanlarına göre masalara yerleştirildiği <strong>Info Session Akıllı Masa Eşleştirme Platformu</strong> gibi canlı yazılımlar geliştiriyor ve teknik içerik üretimine katkıda bulunuyorum.",
 
     "about.card3.title": "Çapraz Platform & Düşük Gecikmeli Ağ Mimarileri",
-    "about.card3.text": "<strong>Flutter & Dart</strong>, <strong>SwiftUI (iOS)</strong>, <strong>Jetpack Compose (Android)</strong> ve <strong>Python PyQt6 (macOS)</strong> ile çoklu platform deneyimleri inşa ediyorum. WebSockets, Zeroconf/Bonjour (mDNS), ters TCP tünelleri ve macOS CoreGraphics (Quartz) API'leri ile milisaniye seviyesinde çalışan gerçek zamanlı sistemler tasarlıyorum.",
+    "about.card3.text": "<strong>Flutter & Dart</strong>, <strong>SwiftUI (iOS)</strong>, <strong>Jetpack Compose (Android)</strong> ve <strong>Python PyQt6 (Windows &amp; macOS)</strong> ile çoklu platform deneyimleri inşa ediyorum. Zorunlu TLS WebSockets (wss://), Zeroconf/Bonjour (mDNS), Win32 SendInput ve macOS CoreGraphics (Quartz) API'leri ile milisaniye seviyesinde çalışan gerçek zamanlı sistemler tasarlıyorum.",
 
     "about.card4.title": "Web Sistemleri, Masaüstü & Gömülü IoT",
     "about.card4.text": "Modern web tarafında <strong>React 19</strong>, <strong>Node.js/Express</strong> ve kurumsal <strong>ASP.NET Core MVC (Entity Framework Core, SQL Server)</strong> mimarileri; donanım tarafında ise <strong>ESP32 / ESP8266</strong> mikrodenetleyicileriyle Wi-Fi tabanlı <strong>IoT Kahve Makinesi Kontrolü</strong> ve hassas ADC sensör okuma devreleri geliştiriyorum.",
@@ -58,28 +58,30 @@ export const I18N = {
     "skills.iot.relay": "Wi-Fi Röle & Durum Makinesi Otomasyonu",
 
     "featured.eyebrow": "Vitrin Projesi · Mağazalarda Yayında",
-    "featured.title": "Öne Çıkan Ürün: Mac Remote (Desktop Remote)",
-    "featured.subtitle": "iOS (iPhone & iPad) ve Android cihazları macOS için ultra düşük gecikmeli kablosuz trackpad, klavye, medya kumandası ve 2200p canlı ekran yansıtıcısına dönüştüren çapraz platform ekosistem.",
-    "featured.badge.live": "Google Play & App Store'da Yayında",
+    "featured.title": "Öne Çıkan Ürün: Desktop Remote",
+    "featured.subtitle": "iOS (iPhone & iPad) ve Android cihazları Windows ve macOS için zorunlu TLS (wss://) şifrelemeli kablosuz trackpad, klavye, medya kumandası ve 2200p canlı ekran yansıtıcısına dönüştüren çapraz platform ekosistem.",
+    "featured.badge.live": "App Store, Google Play & Microsoft Store'da Yayında",
     "featured.badge.appstore_dev": "App Store Geliştirici Profili ↗",
     "featured.badge.play_dev": "Google Play Geliştirici Profili ↗",
-    "featured.badge.notarized": "Apple Developer ID İmzalı & Notarized DMG",
-    "featured.card.tagline": "iOS, Android ve macOS Arasında Milisaniye Seviyesinde Kablosuz Kontrol & Ekran Aktarımı",
-    "featured.card.desc": "Mac Remote; yerel Wi-Fi (Zeroconf/Bonjour mDNS) veya internet (Oracle Cloud VPS üzerinde izole ters TCP tüneli + QR kod eşleştirme) üzerinden çalışan, donanım düzeyinde macOS CoreGraphics (Quartz) girdi enjeksiyonuna ve GPU hızlandırmalı canlı ekran yansıtmasına sahip uçtan uca bir üründür.",
-    "featured.hl1": "Alt piksel hassasiyetinde macOS CoreGraphics (Quartz) çoklu dokunma trackpad ve sürükle-bırak emülasyonu",
-    "featured.hl2": "800p Akıcı moddan 2200p Ultra HD kademesine kadar gerçek zamanlı JPEG ekran akışı ve sıkıştırma kontrolü",
-    "featured.hl3": "Zeroconf / Bonjour (_macremote._tcp) ile sıfır ayarlı LAN keşfi ve ters TCP tüneli ile WAN uzaktan erişim",
-    "featured.hl4": "Dinamik 4 haneli PIN doğrulaması, yerel SwiftUI (iOS), Jetpack Compose (Android) ve PyQt6 (macOS) istemcileri",
+    "featured.badge.notarized": "Zorunlu TLS (wss://) · Apple Notarized DMG & Windows MSIX",
+    "featured.card.tagline": "Windows ve macOS İçin Şifreli Kablosuz Trackpad, Klavye & Canlı Ekran Yansıtıcı",
+    "featured.card.desc": "Desktop Remote; yerel Wi-Fi (Zeroconf/Bonjour mDNS) ve tek dokunuşla Pro WAN şifreli wss:// Relay üzerinden çalışan, donanım düzeyinde Windows Win32 SendInput ve macOS CoreGraphics (Quartz) girdi enjeksiyonuna, trackpad üstü 16:9 canlı önizlemeye ve 800p–2200p ekran yansıtmasına sahip v2.0.0 çapraz platform ürünüdür.",
+    "featured.hl1": "Windows Win32 SendInput ve macOS CoreGraphics (Quartz) ile alt piksel hassasiyetinde çoklu dokunma trackpad, kaydırma ve sürükle-bırak",
+    "featured.hl2": "Trackpad üstü 16:9 canlı ekran önizleme (set_stream), 800p–2200p tam ekran yansıtma, medya kontrolü ve hızlı klavye",
+    "featured.hl3": "Zeroconf/Bonjour (_macremote._tcp) ile anlık LAN keşfi + Yenileme ve Caddy TLS wss:// Relay + 6 karakterli Device Link ile Pro WAN erişimi",
+    "featured.hl4": "Zorunlu TLS (wss://), SHA-256 sertifika sabitleme / TOFU, 6 haneli dinamik PIN ve yerel SwiftUI (iOS/iPadOS), Jetpack Compose (Android) & PyQt6 (Windows/macOS) uygulamaları",
     "featured.btn.play.sub": "ANDROID İSTEMCİSİ",
     "featured.btn.play.main": "Google Play'den İndir",
     "featured.btn.ios.sub": "iOS & iPadOS İSTEMCİSİ",
     "featured.btn.ios.main": "App Store'dan İndir",
-    "featured.btn.dmg.sub": "macOS SUNUCU (v1.5.0)",
-    "featured.btn.dmg.main": "Mac DMG İndir",
+    "featured.btn.ms.sub": "WINDOWS SUNUCU",
+    "featured.btn.ms.main": "Microsoft Store",
+    "featured.btn.dmg.sub": "WINDOWS & macOS (v2.0.0)",
+    "featured.btn.dmg.main": "macOS DMG & Windows Setup",
     "featured.btn.repo": "GitHub Kaynak Kodu",
-    "featured.tab1": "1. Cihaz Keşfi & Bağlantı",
-    "featured.tab2": "2. Trackpad & Canlı Ekran",
-    "featured.tab3": "3. macOS Sunucu Paneli",
+    "featured.tab1": "1. Bağlantı & Pro WAN",
+    "featured.tab2": "2. Trackpad & 16:9 Canlı Önizleme",
+    "featured.tab3": "3. Masaüstü Sunucu Paneli",
 
     "projects.eyebrow": "Açık Kaynak & Mühendislik Portföyü",
     "projects.title": "Projelerim ve Geliştirdiğim Sistemler",
@@ -106,7 +108,7 @@ export const I18N = {
     "scene.01": "Başlangıç",
     "scene.02": "Yolculuk",
     "scene.03": "Yetenekler",
-    "scene.04": "Mac Remote",
+    "scene.04": "Desktop Remote",
     "scene.05": "IoT Donanım",
     "scene.06": "Projeler",
     "scene.07": "İletişim",
@@ -114,13 +116,13 @@ export const I18N = {
     "preloader.skip": "Atla",
     "journey.m1.tag": "Akademik & Ürün",
     "journey.m1.title": "Bilgisayar Mühendisliği",
-    "journey.m1.desc": "Teorik algoritma ve veri yapısı temellerini doğrudan App Store, Google Play, macOS DMG ve Vercel ortamlarında son kullanıcıya ulaşan ürünlere dönüştürüyorum.",
+    "journey.m1.desc": "Teorik algoritma ve veri yapısı temellerini doğrudan App Store, Google Play, Microsoft Store, macOS DMG ve Vercel ortamlarında son kullanıcıya ulaşan ürünlere dönüştürüyorum.",
     "journey.m2.tag": "Topluluk & Algoritma",
     "journey.m2.title": "GDG on Campus Core Team",
     "journey.m2.desc": "Yazılım Core Team üyesi olarak yüzlerce katılımcıyı ortak ilgi alanlarına göre eşleştiren Info Session platformunu geliştirdim.",
     "journey.m3.tag": "Yayın & Dağıtım",
-    "journey.m3.title": "App Store, Google Play & Vercel",
-    "journey.m3.desc": "Apple Developer ID imzalı macOS uygulamalarından Full-Stack React 19 & Neon PostgreSQL web sistemlerine uçtan uca yayın.",
+    "journey.m3.title": "App Store, Google Play & Microsoft Store",
+    "journey.m3.desc": "Apple Developer ID imzalı macOS DMG ve Windows MSIX/EXE paketlerinden Full-Stack React 19 & Neon PostgreSQL web sistemlerine uçtan uca yayın.",
     "journey.cta": "Hakkımda Detayları",
 
     "skills.cta": "Yetenek Detaylarını Aç",
@@ -168,15 +170,15 @@ export const I18N = {
     "nav.contact": "Contact",
 
     "hero.badge.gdg": "GDG on Campus — Software Core Team Member",
-    "hero.badge.store": "Published on Google Play & Apple App Store",
+    "hero.badge.store": "Published on App Store, Google Play & Microsoft Store",
     "hero.greeting": "Hi, I'm",
     "hero.role": "Computer Engineering Student &amp;<br />Software Developer",
     "hero.profile.sub": "Computer Engineering · GDG Core Team",
-    "hero.desc": "<strong>Computer Engineering</strong> student and <strong>GDG on Campus Software Core Team</strong> member. I engineer end-to-end products spanning hardware-level system programming and real-time screen streaming (<strong>macOS, iOS, Android, Flutter</strong>), scalable Full-Stack web architectures (<strong>React 19, ASP.NET Core MVC, PostgreSQL</strong>), and <strong>ESP32/ESP8266 IoT</strong> hardware solutions.",
+    "hero.desc": "<strong>Computer Engineering</strong> student and <strong>GDG on Campus Software Core Team</strong> member. I engineer end-to-end products spanning hardware-level system programming and real-time screen streaming (<strong>Windows, macOS, iOS, Android, Flutter</strong>), scalable Full-Stack web architectures (<strong>React 19, ASP.NET Core MVC, PostgreSQL</strong>), and <strong>ESP32/ESP8266 IoT</strong> hardware solutions.",
     "hero.cta.projects": "Explore Projects",
     "hero.cta.contact": "Get in Touch",
     "hero.cta.details": "Read Details",
-    "hero.metric.stores": "Live on App Store, Google Play & macOS",
+    "hero.metric.stores": "Live Platforms (Windows, macOS, iOS, Android)",
     "hero.metric.domains": "Core Domains (Mobile, Web, Systems, IoT)",
     "hero.metric.community": "GDG on Campus Core Team",
 
@@ -185,13 +187,13 @@ export const I18N = {
     "about.subtitle": "A multi-disciplinary software engineering mindset bridging ultra-low-latency native apps, cloud-native Full-Stack web systems, and embedded microcontroller hardware.",
 
     "about.card1.title": "Computer Engineering & End-to-End Product Delivery",
-    "about.card1.text": "Throughout my <strong>Computer Engineering</strong> studies, I have focused on turning algorithmic foundations into production software. Rather than stopping at prototypes, I ship signed, production-grade software to the <strong>Apple App Store</strong>, <strong>Google Play Store</strong>, <strong>Apple Notarized macOS DMG</strong> releases, and <strong>Vercel Serverless</strong> infrastructure.",
+    "about.card1.text": "Throughout my <strong>Computer Engineering</strong> studies, I have focused on turning algorithmic foundations into production software. Rather than stopping at prototypes, I ship signed, production-grade software to the <strong>Apple App Store</strong>, <strong>Google Play Store</strong>, <strong>Microsoft Store</strong>, <strong>Apple Notarized macOS DMG</strong> &amp; <strong>Windows</strong> installers, and <strong>Vercel Serverless</strong> infrastructure.",
 
     "about.card2.title": "GDG on Campus — Software Core Team",
     "about.card2.text": "Active <strong>Software Core Team Member</strong> at <strong>Google Developer Groups (GDG) on Campus</strong>. I build real-world software for community events—such as the live <strong>Info Session Algorithmic Table-Matching Platform</strong>—and contribute to developer workshops and technical initiatives.",
 
     "about.card3.title": "Cross-Platform & Low-Latency Network Systems",
-    "about.card3.text": "Experienced in building native and cross-platform experiences with <strong>Flutter & Dart</strong>, <strong>SwiftUI (iOS)</strong>, <strong>Jetpack Compose (Android)</strong>, and <strong>Python PyQt6 (macOS)</strong>. Specialized in WebSockets, Zeroconf/Bonjour (mDNS), reverse TCP tunnels, and macOS CoreGraphics (Quartz) synthetic input injection.",
+    "about.card3.text": "Experienced in building native and cross-platform experiences with <strong>Flutter & Dart</strong>, <strong>SwiftUI (iOS)</strong>, <strong>Jetpack Compose (Android)</strong>, and <strong>Python PyQt6 (Windows &amp; macOS)</strong>. Specialized in mandatory TLS WebSockets (wss://), Zeroconf/Bonjour (mDNS), Windows Win32 SendInput, and macOS CoreGraphics (Quartz) synthetic input injection.",
 
     "about.card4.title": "Full-Stack Web, Desktop & Embedded IoT",
     "about.card4.text": "Developing modern web applications with <strong>React 19</strong>, <strong>Node.js/Express</strong>, and enterprise <strong>ASP.NET Core MVC (EF Core, SQL Server)</strong>; alongside embedded <strong>ESP32 / ESP8266</strong> hardware systems including a smart Wi-Fi <strong>IoT Coffee Machine Controller</strong> and oversampled ADC sensor pipelines.",
@@ -212,28 +214,30 @@ export const I18N = {
     "skills.iot.relay": "Wi-Fi Relay & State Machine Automation",
 
     "featured.eyebrow": "Featured Spotlight · Live on App Stores",
-    "featured.title": "Flagship Product: Mac Remote (Desktop Remote)",
-    "featured.subtitle": "An ultra-low-latency cross-platform ecosystem transforming iOS (iPhone & iPad) and Android devices into a wireless trackpad, keyboard, media controller, and 2200p live screen mirror for macOS.",
-    "featured.badge.live": "Published on Google Play & App Store",
+    "featured.title": "Flagship Product: Desktop Remote",
+    "featured.subtitle": "An ultra-low-latency cross-platform ecosystem transforming iOS (iPhone & iPad) and Android devices into a mandatory-TLS (wss://) wireless trackpad, keyboard, media controller, and 2200p live screen mirror for Windows & macOS.",
+    "featured.badge.live": "Live on App Store, Google Play & Microsoft Store",
     "featured.badge.appstore_dev": "App Store Developer Profile ↗",
     "featured.badge.play_dev": "Google Play Developer Profile ↗",
-    "featured.badge.notarized": "Apple Developer ID Signed & Notarized DMG",
-    "featured.card.tagline": "Sub-Millisecond Wireless Control & Real-Time Screen Streaming Across iOS, Android & macOS",
-    "featured.card.desc": "Mac Remote operates seamlessly over local Wi-Fi (Zeroconf/Bonjour mDNS) or the internet (isolated reverse TCP tunnel on Oracle Cloud VPS + QR code pairing), combining hardware-level macOS CoreGraphics (Quartz) input injection with GPU-accelerated live screen streaming.",
-    "featured.hl1": "Sub-pixel macOS CoreGraphics (Quartz) multi-touch trackpad, right-click, 2-finger scroll & drag-select",
-    "featured.hl2": "Real-time JPEG screen streaming from 800p Smooth mode up to 2200p Ultra HD with dynamic quality control",
-    "featured.hl3": "Zero-config LAN discovery via Zeroconf/Bonjour (_macremote._tcp) & WAN remote access via reverse TCP tunnel",
-    "featured.hl4": "Dynamic 4-digit PIN security with native SwiftUI (iOS), Jetpack Compose (Android) & PyQt6 (macOS) apps",
+    "featured.badge.notarized": "Mandatory TLS (wss://) · Apple Notarized DMG & Windows MSIX",
+    "featured.card.tagline": "Encrypted Wireless Trackpad, Keyboard & Live Screen Mirror for Windows & macOS",
+    "featured.card.desc": "Desktop Remote v2.0.0 operates over local Wi-Fi (Zeroconf/Bonjour mDNS) and an optional one-tap Pro WAN encrypted wss:// relay, combining hardware-level Windows Win32 SendInput & macOS CoreGraphics (Quartz) input injection with toggleable 16:9 trackpad preview and 800p–2200p live screen streaming.",
+    "featured.hl1": "Hardware-level Windows Win32 SendInput & macOS CoreGraphics (Quartz) multi-touch trackpad, scrolling & drag-select",
+    "featured.hl2": "Toggleable 16:9 live preview above the trackpad (set_stream), 800p–2200p fullscreen mirroring, media controls & quick keyboard",
+    "featured.hl3": "Zero-config LAN discovery via Zeroconf/Bonjour (_macremote._tcp) with instant refresh & one-tap Pro WAN encrypted wss:// relay (6-char Device Link)",
+    "featured.hl4": "Mandatory TLS (wss://) with SHA-256 certificate pinning / TOFU, 6-digit CSPRNG PIN & lockout, plus native SwiftUI (iOS/iPadOS), Jetpack Compose (Android) & PyQt6 (Windows/macOS) apps",
     "featured.btn.play.sub": "ANDROID CLIENT",
     "featured.btn.play.main": "Get it on Google Play",
     "featured.btn.ios.sub": "iOS & iPadOS CLIENT",
     "featured.btn.ios.main": "Download on App Store",
-    "featured.btn.dmg.sub": "macOS SERVER (v1.5.0)",
-    "featured.btn.dmg.main": "Download Mac DMG",
+    "featured.btn.ms.sub": "WINDOWS SERVER",
+    "featured.btn.ms.main": "Microsoft Store",
+    "featured.btn.dmg.sub": "WINDOWS & macOS (v2.0.0)",
+    "featured.btn.dmg.main": "macOS DMG & Windows Setup",
     "featured.btn.repo": "GitHub Source Code",
-    "featured.tab1": "1. Discovery & Connection",
-    "featured.tab2": "2. Trackpad & Live Screen",
-    "featured.tab3": "3. macOS Server Control Panel",
+    "featured.tab1": "1. Connect & Pro WAN",
+    "featured.tab2": "2. Trackpad & Live Preview",
+    "featured.tab3": "3. Desktop Server Panel",
 
     "projects.eyebrow": "Open Source & Engineering Portfolio",
     "projects.title": "Projects & Engineered Systems",
@@ -260,7 +264,7 @@ export const I18N = {
     "scene.01": "Overview",
     "scene.02": "Journey",
     "scene.03": "Skills",
-    "scene.04": "Mac Remote",
+    "scene.04": "Desktop Remote",
     "scene.05": "IoT Hardware",
     "scene.06": "Projects",
     "scene.07": "Contact",
@@ -268,13 +272,13 @@ export const I18N = {
     "preloader.skip": "Skip",
     "journey.m1.tag": "Academic & Product",
     "journey.m1.title": "Computer Engineering",
-    "journey.m1.desc": "Turning algorithmic and data-structure foundations directly into shipped applications across App Store, Google Play, macOS DMG, and Vercel.",
+    "journey.m1.desc": "Turning algorithmic and data-structure foundations directly into shipped applications across App Store, Google Play, Microsoft Store, macOS DMG, and Vercel.",
     "journey.m2.tag": "Community & Algorithms",
     "journey.m2.title": "GDG on Campus Core Team",
     "journey.m2.desc": "Building live community software as a Software Core Team Member—including the 8-dimensional Info Session table-matching platform.",
     "journey.m3.tag": "Production Releases",
-    "journey.m3.title": "App Store, Google Play & Vercel",
-    "journey.m3.desc": "From Apple Developer ID signed macOS releases to Full-Stack React 19 & Neon Serverless Postgres production deployments.",
+    "journey.m3.title": "App Store, Google Play & Microsoft Store",
+    "journey.m3.desc": "From Apple Developer ID signed macOS DMG & Windows MSIX/EXE packages to Full-Stack React 19 & Neon Serverless Postgres deployments.",
     "journey.cta": "About Details",
 
     "skills.cta": "Open Tech Matrix",
@@ -318,14 +322,14 @@ export const TYPEWRITER_PHRASES = {
     "Flutter & Çapraz Platform Uygulamalar (iOS, Android, macOS, Windows)",
     "Native Mobil & Masaüstü (SwiftUI, Jetpack Compose, Python PyQt6)",
     "Full-Stack Web Mimarileri (React 19, ASP.NET Core MVC, Node.js)",
-    "Düşük Gecikmeli Ağ & Sistem Programlama (WebSockets, CoreGraphics)",
+    "Düşük Gecikmeli Ağ & Sistem Programlama (TLS WSS, Win32, Quartz)",
     "IoT & Gömülü Sistem Çözümleri (ESP32, ESP8266, Arduino C/C++)"
   ],
   en: [
     "Flutter & Cross-Platform Apps (iOS, Android, macOS, Windows)",
     "Native Mobile & Desktop (SwiftUI, Jetpack Compose, Python PyQt6)",
     "Full-Stack Web Architectures (React 19, ASP.NET Core MVC, Node.js)",
-    "Low-Latency Networking & Systems (WebSockets, CoreGraphics Quartz)",
+    "Low-Latency Networking & Systems (TLS WSS, Win32, Quartz)",
     "IoT & Embedded Hardware Solutions (ESP32, ESP8266, Arduino C/C++)"
   ]
 };
@@ -333,30 +337,30 @@ export const TYPEWRITER_PHRASES = {
 export const FEATURED_SCREENS = {
   tr: [
     {
-      src: "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/tr1.png",
-      caption: "Zeroconf/Bonjour otomatik Mac keşfi, QR kod ile WAN eşleştirme ve 4 haneli PIN girişi"
+      src: "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/tr_connect.png",
+      caption: "Zeroconf/Bonjour anlık LAN keşfi, QR kod / 6 haneli PIN ve tek dokunuşla Pro WAN Relay bağlantısı"
     },
     {
-      src: "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/tr2.png",
-      caption: "Donanım düzeyinde çoklu dokunma Trackpad, canlı ekran yansıtma ve dinamik çözünürlük (800p–2200p)"
+      src: "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/tr_trackpad.png",
+      caption: "Donanım düzeyinde Trackpad, trackpad üstü 16:9 canlı ekran önizleme (set_stream) ve 800p–2200p tam ekran yansıtma"
     },
     {
-      src: "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/mac_server_tr.png",
-      caption: "macOS PyQt6 Sunucu Kontrol Paneli: Dinamik PIN, LAN IP, WAN tünel adresi ve QR kod"
+      src: "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/desktop_server_tr.png",
+      caption: "Windows & macOS PyQt6 Sunucu Paneli: Zorunlu TLS (wss://), 6 haneli PIN, QR kod ve Pro WAN Device Link"
     }
   ],
   en: [
     {
-      src: "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/en1.png",
-      caption: "Zeroconf/Bonjour automatic Mac discovery, WAN QR code pairing, and 4-digit PIN authentication"
+      src: "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/en_connect.png",
+      caption: "Instant Zeroconf/Bonjour LAN discovery, QR / 6-digit PIN pairing, and one-tap Pro WAN Relay connection"
     },
     {
-      src: "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/en2.png",
-      caption: "Hardware-level multi-touch Trackpad, live screen mirror & dynamic resolution switcher (800p–2200p)"
+      src: "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/en_trackpad.png",
+      caption: "Hardware-level Trackpad, toggleable 16:9 live screen preview (set_stream), and 800p–2200p fullscreen mirroring"
     },
     {
-      src: "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/mac_server_en.png",
-      caption: "macOS PyQt6 Server Control Panel: Dynamic 4-digit PIN, LAN IP, WAN tunnel address & QR code"
+      src: "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/desktop_server_en.png",
+      caption: "Windows & macOS PyQt6 Server Panel: Mandatory TLS (wss://), 6-digit PIN, QR code & Pro WAN Device Link"
     }
   ]
 };

@@ -68,24 +68,24 @@ export const PROJECTS_DATA = [
     forks: 0,
     language: "Python",
     title: {
-      tr: "Mac Remote (Desktop Remote) — iOS, Android & macOS",
-      en: "Mac Remote (Desktop Remote) — iOS, Android & macOS"
+      tr: "Desktop Remote — Windows, macOS, iOS & Android",
+      en: "Desktop Remote — Windows, macOS, iOS & Android"
     },
     categoryBadge: {
-      tr: "Mobil & Sistem · Mağazada Yayında",
-      en: "Mobile & Systems · On App Stores"
+      tr: "Mobil & Masaüstü · Mağazalarda Yayında",
+      en: "Mobile & Desktop · On All Stores"
     },
     description: {
-      tr: "iPhone, iPad ve Android cihazları macOS için ultra düşük gecikmeli kablosuz trackpad, klavye, medya kumandası ve 2200p canlı ekran yansıtıcısına dönüştüren çapraz platform sistem. Google Play ve App Store'da yayında.",
-      en: "Cross-platform ecosystem turning iPhone, iPad, and Android devices into an ultra-low-latency wireless trackpad, keyboard, media controller, and 2200p live screen mirror for macOS. Published on Google Play & App Store."
+      tr: "iPhone, iPad ve Android cihazları Windows ve macOS için zorunlu TLS (wss://) şifrelemeli kablosuz trackpad, klavye, medya kumandası ve 800p–2200p canlı ekran yansıtıcısına dönüştüren v2.0.0 çapraz platform sistem. App Store, Google Play ve Microsoft Store'da yayında.",
+      en: "v2.0.0 cross-platform ecosystem turning iPhone, iPad, and Android devices into a mandatory-TLS (wss://) wireless trackpad, keyboard, media controller, and 800p–2200p live screen mirror for Windows and macOS. Live on App Store, Google Play & Microsoft Store."
     },
     tech: [
       "Python & PyQt6",
-      "SwiftUI (iOS)",
+      "SwiftUI (iOS/iPadOS)",
       "Kotlin & Compose",
-      "WebSockets",
-      "CoreGraphics Quartz",
-      "Zeroconf/Bonjour"
+      "TLS WSS (Asyncio)",
+      "Win32 & Quartz",
+      "Zeroconf / mDNS"
     ],
     links: [
       {
@@ -101,21 +101,15 @@ export const PROJECTS_DATA = [
         type: "live"
       },
       {
-        labelTr: "Mac DMG (v1.5.0)",
-        labelEn: "Mac DMG (v1.5.0)",
+        labelTr: "Microsoft Store",
+        labelEn: "Microsoft Store",
+        url: "https://apps.microsoft.com/detail/9MWQBN375TSJ",
+        type: "live"
+      },
+      {
+        labelTr: "Masaüstü v2.0.0 (DMG / EXE)",
+        labelEn: "Desktop v2.0.0 (DMG / EXE)",
         url: "https://github.com/ibrahimtemur/mac-remote-app/releases/latest",
-        type: "live"
-      },
-      {
-        labelTr: "App Store Dev",
-        labelEn: "App Store Dev",
-        url: "https://apps.apple.com/us/developer/ibrahim-temur/id6812348432",
-        type: "live"
-      },
-      {
-        labelTr: "Play Store Dev",
-        labelEn: "Play Store Dev",
-        url: "https://play.google.com/store/apps/developer?id=%C4%B0brahim+Temur",
         type: "live"
       },
       {
