@@ -22,6 +22,13 @@ export const SOCIAL_LINKS = [
     icon: "linkedin"
   },
   {
+    id: "instagram",
+    name: "Instagram",
+    handle: "@ibrahimtemurr_",
+    url: "https://www.instagram.com/ibrahimtemurr_/",
+    icon: "instagram"
+  },
+  {
     id: "appstore",
     name: "App Store",
     handle: "Developer · İbrahim Temur",
@@ -36,25 +43,18 @@ export const SOCIAL_LINKS = [
     icon: "play"
   },
   {
+    id: "microsoftstore",
+    name: "Microsoft Store",
+    handle: "Developer · İbrahim Temur",
+    url: "https://apps.microsoft.com/detail/9mwqbn375tsj?hl=tr-TR&gl=TR",
+    icon: "monitor"
+  },
+  {
     id: "email",
     name: "Email",
     handle: "ibrahimtemur847@gmail.com",
     url: "mailto:ibrahimtemur847@gmail.com",
     icon: "mail"
-  },
-  {
-    id: "x",
-    name: "X (Twitter)",
-    handle: "@ibrahim_temur_",
-    url: "https://x.com/ibrahim_temur_",
-    icon: "x"
-  },
-  {
-    id: "instagram",
-    name: "Instagram",
-    handle: "@ibrahimtemurr_",
-    url: "https://www.instagram.com/ibrahimtemurr_/",
-    icon: "instagram"
   }
 ];
 
