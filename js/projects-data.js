@@ -46,7 +46,7 @@ export const SOCIAL_LINKS = [
     id: "microsoftstore",
     name: "Microsoft Store",
     handle: "Developer · İbrahim Temur",
-    url: "https://apps.microsoft.com/detail/9mwqbn375tsj?hl=tr-TR&gl=TR",
+    url: "https://apps.microsoft.com/search/publisher?name=%C4%B0brahim+Temur&hl=tr-TR&gl=TR",
     icon: "monitor"
   },
   {
