@@ -12,9 +12,9 @@ import {
   HERO_INTRO_START_Z,
   HERO_INTRO_END_Z,
   createCameraRig
-} from "./camera-path.js?v=16";
-import { FEATURED_SCREENS, getActiveLang } from "./i18n.js?v=16";
-import { getActiveTheme, getThemeSceneColors } from "./theme.js?v=16";
+} from "./camera-path.js?v=17";
+import { FEATURED_SCREENS, getActiveLang } from "./i18n.js?v=17";
+import { getActiveTheme, getThemeSceneColors } from "./theme.js?v=17";
 
 const MAC_SCREENSHOT_BASE =
   "https://raw.githubusercontent.com/ibrahimtemur/mac-remote-app/main/screenshots/";

@@ -13,17 +13,17 @@ import {
   t,
   initI18n,
   onLanguageChange
-} from "./i18n.js?v=16";
-import { getActiveTheme, getThemeSceneColors, initTheme } from "./theme.js?v=16";
+} from "./i18n.js?v=17";
+import { getActiveTheme, getThemeSceneColors, initTheme } from "./theme.js?v=17";
 import {
   EMAIL_ADDRESS,
   SOCIAL_LINKS,
   PROJECTS_DATA,
   getProjects,
   getProjectById
-} from "./projects-data.js?v=16";
-import { syncWithGitHubApi, updateGitHubStatusLabel } from "./github.js?v=16";
-import { initPalette } from "./palette.js?v=16";
+} from "./projects-data.js?v=17";
+import { syncWithGitHubApi, updateGitHubStatusLabel } from "./github.js?v=17";
+import { initPalette } from "./palette.js?v=17";
 
 export { getActiveLang, getThemeSceneColors };
 

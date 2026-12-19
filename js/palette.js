@@ -3,9 +3,9 @@
    Quick search across all 7 scenes, projects, and portfolio actions.
    ========================================================================== */
 
-import { PROJECTS_DATA } from "./projects-data.js?v=16";
-import { getActiveLang, t, applyLanguage } from "./i18n.js?v=16";
-import { getActiveTheme, toggleTheme } from "./theme.js?v=16";
+import { PROJECTS_DATA } from "./projects-data.js?v=17";
+import { getActiveLang, t, applyLanguage } from "./i18n.js?v=17";
+import { getActiveTheme, toggleTheme } from "./theme.js?v=17";
 
 let paletteActions = {};
 let isPaletteOpen = false;
